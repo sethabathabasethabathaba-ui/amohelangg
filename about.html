@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamIt | About</title>
+    <meta name="description" content="StreamIt is a student web design project: a simple video streaming website with films, series and documentaries.">
+
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <link rel="stylesheet" href="assets/bootstrap/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#mainContent">Skip to main content</a>
+
+
+ <header class="site-header">
+<nav class="navbar navbar-expand-lg site-navbar" aria-label="Main navigation">
+<div class="container">
+
+ <a class="navbar-brand d-flex align-items-center" href="index.html">
+<img src="assets/logo.png" alt="StreamIt logo: a small film camera inside a purple and orange circle" width="46" height="46" class="logo-image">
+ <span class="logo-text ms-2">Stream<span class="logo-text-orange">It</span></span>
+</a>
+
+<button class="navbar-toggler" type="button" aria-label="Open navigation menu">
+<span class="navbar-toggler-icon"></span> </button>
+
+ <div class="collapse navbar-collapse" id="mainMenu">
+
+ <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="browse.html">Browse</a></li>
+ <li><a href="signin.html">Sign In</a></li>
+ <li><a href="about.html">About</a></li>
+ </ul>
+</div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main id="mainContent">
+        <section class="container content-section" aria-labelledby="aboutTitle">
+            <h1 class="section-title mb-3" id="aboutTitle">About StreamIt</h1>
+            <p>A simple place to discover a story, read its details and save it for later.</p>
+            <div class="row g-3 mb-4">
+                <article class="col-md-4">
+                    <div class="about-card">
+                        <h2>Our idea</h2>
+                        <p>StreamIt is our first streaming website, created by Nomavela Maboka, Nthatisi Makong and Amohelang Sethabathaba</p>
+                    </div>
+                </article>
+                <article class="col-md-4">
+                    <div class="about-card">
+                        <h2>Who it is for</h2>
+                        <p>Students and casual viewers who want to browse short descriptions and keep a simple watchlist. No subscription, real accounts or payment features are included.</p>
+                    </div>
+                </article>
+                <article class="col-md-4">
+                    <div class="about-card">
+                        <h2>How to use it</h2>
+                        <ol>
+                            <li>Go to Browse.</li>
+                            <li>Search and choose a genre.</li>
+                            <li>Open Details / Watch.</li>
+                            <li>Save a title to My List.</li>
+                        </ol>
+                    </div>
+                </article>
+            </div>
+            <section id="faq" class="mb-4" aria-labelledby="faqTitle">
+                <h2 class="section-title mb-3" id="faqTitle">Help / FAQ</h2>
+                <details>
+                    <summary>Can I watch the catalogue films?</summary>
+                    <p>The catalogue films and series are fictional samples. The Watch action opens a clearly labelled legal Blender sample video, not a trailer for the fictional title.</p>
+                </details>
+                <details>
+                    <summary>Where is My List saved?</summary>
+                    <p>In localStorage in the same browser and website address. Clearing browser data removes it; using a different browser does not copy it.</p>
+                </details>
+                <details>
+                    <summary>Why does the site show a backup catalogue?</summary>
+                    <p>Your browser may block JSON requests when a page is opened directly from a folder. The backup keeps browsing working. Publish the entire folder to test Fetch properly.</p>
+                </details>
+                <details>
+                    <summary>Are Trending and Recommended based on real users?</summary>
+                    <p>No. They are fixed sample picks for this assignment, not real viewing statistics or personalised recommendations.</p>
+                </details>
+            </section>
+            <section id="contact" class="mb-4" aria-labelledby="contactTitle">
+                <h2 class="section-title mb-3" id="contactTitle">Contact / help</h2>
+                <p>For this classroom demo, use the FAQ above. In a real service this section would provide customer support. No working support email or message submission is provided.</p>
+                <a class="btn btn-streamit" href="#faq">Read the help answers</a>
+            </section>
+            <section id="credits" aria-labelledby="creditsTitle">
+                <h2 class="section-title mb-3" id="creditsTitle">Artwork and video credits</h2>
+                <p>All 15 poster images are original abstract demonstration artwork made for this project, not official film posters. The fictional titles, descriptions and ratings are sample data.</p>
+                <p>The temporary camera logo is newly created placeholder artwork, not the user's uploaded logo. Replace assets/logo.png with the supplied PNG before submission.</p>
+                <p>Sample video links point to the official Blender channel. No film or YouTube thumbnail has been copied into the project.</p>
+                <ul>
+                    <li><a href="https://www.youtube.com/watch?v=aqz-KE-bpKQ" target="_blank" rel="noopener noreferrer">Big Buck Bunny</a> (2008), Blender Foundation.</li>
+                    <li><a href="https://www.youtube.com/watch?v=eRsGyueVLvQ" target="_blank" rel="noopener noreferrer">Sintel</a> (2010), Blender Foundation.</li>
+                    <li><a href="https://www.youtube.com/watch?v=R6MlUcmOul8" target="_blank" rel="noopener noreferrer">Tears of Steel</a> (2012), Blender Foundation.</li>
+                    <li><a href="https://www.youtube.com/watch?v=TLkA0RELQ1g" target="_blank" rel="noopener noreferrer">Elephants Dream</a> (2006), Blender Foundation.</li>
+                </ul>
+                <p>These open films are credited under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0</a>. External websites may have their own terms.</p>
+                <p>Bootstrap 5.3.3 is bundled locally under its MIT licence. Beginner tutorial references are in CODE-GUIDE.md.</p>
+            </section>
+            <div class="status-box" id="loadingBox" role="status">
+                <p>Loading the catalogue...</p>
+            </div>
+            <div class="alert alert-warning d-none" id="errorBox" role="status"></div>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <h4>StreamIt</h4>
+                    <p>
+                        A first-year web design demonstration of a streaming website.
+                        Browse films, series and documentaries and build your own watchlist.
+                    </p>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h4>Pages</h4>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse</a></li>
+                        <li><a href="mylist.html">My List</a></li>
+                        <li><a href="signin.html">Sign In</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h4>Help</h4>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html#faq">Frequently asked questions</a></li>
+                        <li><a href="about.html#contact">Contact us</a></li>
+                        <li><a href="about.html#credits">Image and video credits</a></li>
+                    </ul>
+                </div>
+
+                
+
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 StreamIt student project. Legal sample video links from the Blender Foundation,
+                used under the Creative Commons Attribution 3.0 licence.
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title" id="modalTitle">Title</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row g-3">
+
+                        <div class="col-md-4">
+                            <img src="assets/logo.png" alt="Poster" class="modal-poster w-100" id="modalPoster">
+                        </div>
+
+                        <div class="col-md-8">
+                            <p class="modal-meta" id="modalMeta"></p>
+                            <p class="modal-description" id="modalDescription"></p>
+                            <p class="credit-text mb-0" id="modalCredit"></p>
+                        </div>
+
+                    </div>
+
+                    <hr>
+
+                    <div id="modalTrailer"></div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-streamit" id="modalListButton">Add to My List</button>
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Close</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="liveToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+            <div class="toast-header">
+                <strong class="me-auto">StreamIt</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body" id="toastMessage">Saved.</div>
+        </div>
+    </div>
+
+
+    <script src="assets/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/fallback-data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamIt | Sign In</title>
+    <meta name="description" content="StreamIt is a student web design project: a simple video streaming website with films, series and documentaries.">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="assets/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+
+<header class="site-header">
+<nav class="navbar navbar-expand-lg site-navbar" aria-label="Main navigation">
+ <div class="container">
+
+ <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    
+    <img src="assets/logo.png" alt="StreamIt logo: a small film camera inside a purple and orange circle" width="46" height="46" class="logo-image">
+                    
+    <span class="logo-text ms-2">Stream<span class="logo-text-orange">It</span></span>
+                </a>
+
+<button class="navbar-toggler" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="mainMenu">
+ <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="browse.html">Browse</a></li>
+ <li><a href="signin.html">Sign In</a></li>
+ <li><a href="about.html">About</a></li>
+ </ul>
+</div>
+
+</div>
+</nav>
+</header>
+
+<main id="mainContent">
+<section class="container content-section" aria-labelledby="signinTitle">
+<div class="row justify-content-center">
+ <div class="col-md-8 col-lg-6">
+<div class="form-box">
+
+<h1 id="signinTitle">Sign In</h1>
+ <p>Begin your journey</p>
+
+<form>
+  <div class="mb-3">
+
+<label class="form-label">Nickname</label>
+ <input id="nickname" class="form-control" type="text" placeholder="MovieFan">
+ </div>
+
+ <div class="mb-3">
+<label class="form-label">Email</label>
+  <input type="email" required placeholder="moviefan@example.com">
+ </div>
+                        
+<button class="btn btn-streamit" type="submit">Try demo sign-in</button>                        
+</form>
+<p class="form-text"></p>
+ </div>
+</div>
+</div>
+
+<div class="status-box">
+   <p>Loading the catalogue...</p>
+</div>
+
+ <div class="alert alert-warning d-none" id="errorBox" role="status"></div>
+ </section>
+</main>
+
+
+ <footer class="site-footer">
+ <div class="container">
+  <div class="row g-4">
+
+    <div class="col-md-4">
+    <h4>StreamIt</h4>
+        <p>A streaming website. Browse films, series and documentaries and build your own watchlist.</p>
+</div>
+
+ <div class="col-6 col-md-2">
+    <h4>Pages</h4>
+    <ul class="list-unstyled">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="browse.html">Browse</a></li>
+    <li><a href="mylist.html">My List</a></li>
+    <li><a href="signin.html">Sign In</a></li>
+    <li><a href="about.html">About</a></li>
+   </ul>
+</div>
+
+ <div class="col-6 col-md-3">
+    <h4>Help</h4>
+    <ul class="list-unstyled">
+    <li><a href="about.html#faq">Frequently asked questions</a></li>
+    <li><a href="about.html#contact">Contact us</a></li>
+    <li><a href="about.html#credits">Image and video credits</a></li>
+    </ul>        
+ </div>
+</div>
+
+<div class="footer-bottom">
+    &copy; 2026 StreamIt student project.
+ </div>
+</div>
+    </footer>
+
+
+    <div class="modal fade" id="detailsModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+<div class="modal-header">
+    <h2 class="modal-title" id="modalTitle">Title</h2>
+    <button type="button" ></button>
+</div>
+
+<div class="modal-body">
+ <div class="row g-3">
+
+ <div class="col-md-4">
+    <img src="assets/logo.png" alt="Poster" class="modal-poster w-100" id="modalPoster">
+ </div>
+
+ <div class="col-md-8">
+    <p  id="modalMeta"></p>
+     <p  id="modalDescription"></p>
+     <p  id="modalCredit"></p>
+  </div>
+
+ </div>
+
+  <hr>
+
+  <div id="modalTrailer"></div>
+</div>
+
+ <div class="modal-footer">
+     <button type="button" id="modalListButton">Add to My List</button>
+       <button type="button" data-bs-dismiss="modal">Close</button>
+    
+    </div>
+
+     </div>
+   </div>
+ </div>
+
+
+ <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="liveToast" >
+      <div class="toast-header">
+         <strong class="me-auto">StreamIt</strong>
+            <button type="button" class="btn-close" ></button>
+        </div>
+      <div  id="toastMessage">Saved.</div>
+   </div>
+ </div>
+
+
+    <script src="assets/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/fallback-data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
